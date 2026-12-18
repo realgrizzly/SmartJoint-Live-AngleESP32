@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าหลัก | Admin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/Admin/admin_home.css">
+</head>
+
+<body>
+    <div class="main-body">
+        <h1>ADMIN DASHBOARD</h1>
+        <p class="subtitle">จัดการข้อมูลและติดตามสถานะของระบบ</p>
+        
+        <div class="container-menu">
+            <a href="../Admin/AdminMenu1/Admin_menu1_physio.html" class="menu-card">
+                <div class="icon"><i class="fa-solid fa-users" style="color: rgb(26, 21, 40);"></i></div>
+                <h2>จัดการผู้ใช้งาน</h2>
+                <p>จัดการข้อมูลนักกายภาพบำบัดและข้อมูลผู้ป่วย</p>
+            </a>
+            
+            <a href="../Admin/AdminMenu2/Admin_menu2.html" class="menu-card">
+                <div class="icon"><i class="fa-solid fa-microchip" style="color: rgb(0, 101, 198);"></i></div>
+                <h2>อุปกรณ์</h2>
+                <p>จัดการอุปกรณ์และตรวจสอบสถานะ</p>
+            </a>
+
+            <a href="../Admin/AdminMenu3/Admin_menu3.html" class="menu-card">
+                <div class="icon"><i class="fa-solid fa-chart-simple" style="color: rgb(34, 183, 0);"></i></div>
+                <h2>Dashboard</h2>
+                <p>ดูภาพรวมและสถิติของระบบ</p>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-storage-compat.js"></script>
+    <script src="../config/firebase-config.js"></script>
+    <script src="../JS/Admin_home.js"></script>
+
+</body>
+</html>
